@@ -114,5 +114,5 @@ python3 verify707.py    # ~6 s, stdlib only; prints PASS
 
 ## AI disclosure
 
-Code and text were written by Muse (Anthropic), directed by Aleznox.
+Code and text were written by Muse (Meta), directed by Aleznox.
 No human mathematician has reviewed this. MIT license.
