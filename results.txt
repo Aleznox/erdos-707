@@ -1,0 +1,23 @@
+sets diameter<=50: 8628   diameter<=20: 401
+q= 3 v=  13 embedded_d50= 480 newly= 480 cumulative= 480 remaining=8148 embedded_d20= 32
+q= 4 v=  21 embedded_d50= 277 newly= 260 cumulative= 740 remaining=7888 embedded_d20= 20
+q= 5 v=  31 embedded_d50=1299 newly=1185 cumulative=1925 remaining=6703 embedded_d20= 84
+q= 7 v=  57 embedded_d50=1119 newly= 853 cumulative=2778 remaining=5850 embedded_d20= 68
+q= 8 v=  73 embedded_d50= 666 newly= 472 cumulative=3250 remaining=5378 embedded_d20= 34
+q= 9 v=  91 embedded_d50= 822 newly= 523 cumulative=3773 remaining=4855 embedded_d20= 44
+q=11 v= 133 embedded_d50=1682 newly= 971 cumulative=4744 remaining=3884 embedded_d20=100
+q=13 v= 183 embedded_d50=1466 newly= 715 cumulative=5459 remaining=3169 embedded_d20= 64
+q=16 v= 273 embedded_d50= 300 newly=  92 cumulative=5551 remaining=3077 embedded_d20= 17
+q=17 v= 307 embedded_d50=2148 newly= 772 cumulative=6323 remaining=2305 embedded_d20=109
+q=19 v= 381 embedded_d50=1410 newly= 338 cumulative=6661 remaining=1967 embedded_d20= 71
+q=23 v= 553 embedded_d50=1952 newly= 464 cumulative=7125 remaining=1503 embedded_d20=100
+q=25 v= 651 embedded_d50= 654 newly= 113 cumulative=7238 remaining=1390 embedded_d20= 29
+q=27 v= 757 embedded_d50= 788 newly= 125 cumulative=7363 remaining=1265 embedded_d20= 43
+q=29 v= 871 embedded_d50=2060 newly= 321 cumulative=7684 remaining= 944 embedded_d20= 90
+q=31 v= 993 embedded_d50=1605 newly= 182 cumulative=7866 remaining= 762 embedded_d20= 72
+q=32 v=1057 embedded_d50= 395 newly=  23 cumulative=7889 remaining= 739 embedded_d20= 20
+q=37 v=1407 embedded_d50=1365 newly= 108 cumulative=7997 remaining= 631 embedded_d20= 67
+embedded at some q<=37: 7997 of 8628; remaining 631 (diameter<=20: 20 of 401)
+remaining diameter<=20: [(0, 1, 3, 11), (0, 1, 4, 11), (0, 1, 7, 12), (0, 1, 9, 13), (0, 2, 7, 13), (0, 4, 7, 13), (0, 4, 5, 14), (0, 1, 5, 16), (0, 3, 10, 16), (0, 3, 12, 16), (0, 4, 7, 16), (0, 6, 7, 16), (0, 1, 14, 17), (0, 1, 14, 18), (0, 5, 7, 18), (0, 1, 13, 19), (0, 3, 13, 19), (0, 1, 7, 20), (0, 3, 4, 20), (0, 7, 11, 20)]
+remaining sha256: 5d090e9539edbb61441c20ec72a6ca3f4ca7cd6d82d5f99a7d4865621e28ac97
+elapsed 7.3s
